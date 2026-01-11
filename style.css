@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+}
+body{background-color: #F0FFDF;}
+.container{
+  margin-left: 40%;
+  margin-top: 5%;
+}
+h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+  font-family: 'Indie Flower', cursive;
+}
+p{
+  font-size: 18px;
+  margin-left: 50px;
+}
+#taskInput{
+  margin-bottom: 20px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid black;
+  height: 25px;
+  text-align: center;
+  /* font-family: 'Indie Flower', cursive; */
+}
+li{display: flex;
+margin-bottom: 5px;
+font-family: cursive;
+}
+li:hover{
+  cursor: pointer;
+}
+.highlight {
+  background-color:#d9fbb2;
+  /* border-radius: 10px; */
+}
+#addTask {
+  border: 1px solid black;
+  /* font-family: 'Indie Flower', cursive; */
+  font-size: 15px;
+   height: 28px;
+  border-radius: 10px;
+  padding: 0px 20px ;
+  border: 1px solid black;
+}
+#addTask:hover {
+  color: white;
+  background-color: green;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+.removeButton {
+  color: #fe083d;
+  cursor: pointer;
+  margin-left: 5px;
+}
+.editTask{
+  color: #7ad2fe;
+  margin-left: 10px;
+  cursor: pointer;
+}
